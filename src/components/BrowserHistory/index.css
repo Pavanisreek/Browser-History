@@ -1,0 +1,110 @@
+.con {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.con1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.con11 {
+  display: flex;
+  background-color: #3367d6;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.con2 {
+  display: flex;
+  align-self: center;
+  margin: auto;
+}
+
+.con22 {
+  background-color: #2850a7;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #6697ff;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+.image {
+  height: 26px;
+  width: 98px;
+  display: flex;
+  align-self: center;
+}
+
+.image1 {
+  height: 20px;
+  width: 20px;
+}
+
+.inputCon {
+  color: #f8fafc;
+  background-color: #2850a7;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 500;
+  width: 100%;
+  outline: none;
+  border: 1px solid #6697ff;
+  border-left: none;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  padding-left: 10px;
+}
+
+@media screen and (min-width: 576px) {
+  .inputCon {
+    width: 400px;
+  }
+}
+
+.con3 {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .con3 {
+    align-items: flex-start;
+  }
+}
+
+.ulCon {
+  box-shadow: 0 0 10px rgba(0, 0, 0.2, 0.2);
+  margin: 40px;
+  padding-left: 0px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .ulCon {
+    justify-content: flex-start;
+  }
+}
+
+.paraa {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: 'Roboto';
+  width: 100%;
+  min-height: 400px;
+  color: #64748b;
+  font-size: 22px;
+}
